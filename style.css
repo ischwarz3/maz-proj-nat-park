@@ -1,0 +1,16 @@
+body {
+  background: #FFC067;
+  color: #fff;
+  padding: 50px;
+  font-family: cursive;
+}
+
+p {
+  color: darkred;
+}
+a {
+  color: #05a2fc;
+}
+ul, ol {
+  color: darkgreen;
+}
